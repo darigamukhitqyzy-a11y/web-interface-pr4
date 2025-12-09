@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пайдаланушы Web-интерфейсі</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Тапсырыс басқару жүйесі</h1>
+    <span>Версия 1.0</span>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <button onclick="showSection('orders')">Тапсырыстар журналы</button>
+      <button onclick="showSection('current')">Ағымдағы тапсырыс</button>
+      <button onclick="showSection('clients')">Клиенттер тізімі</button>
+      <button onclick="showSection('books')">Тауарлар тізімі</button>
+      <button onclick="showSection('payment')">Төлемдер</button>
+      <button onclick="showSection('save')">Сақтау және басып шығару</button>
+    </aside>
+
+    <main class="content">
+      <section id="orders" class="section">
+        <h2>Тапсырыстар журналы</h2>
+        <p>Барлық тапсырыстардың тізімі көрсетіледі.</p>
+        <table>
+          <tr><th>ID</th><th>Клиент</th><th>Кітап</th><th>Сомасы</th></tr>
+          <tr><td>1</td><td>Анна</td><td>Кітап A</td><td>5000 ₸</td></tr>
+          <tr><td>2</td><td>Бекзат</td><td>Кітап B</td><td>3500 ₸</td></tr>
+        </table>
+      </section>
+
+      <section id="current" class="section">
+        <h2>Ағымдағы тапсырыс</h2>
+        <form id="orderForm">
+          <label>Клиенттің аты:</label>
+          <input type="text" id="clientName" required>
+
+          <label>Кітап:</label>
+          <select id="bookSelect">
+            <option value="Кітап A">Кітап A</option>
+            <option value="Кітап B">Кітап B</option>
+            <option value="Кітап C">Кітап C</option>
+          </select>
+
+          <label>Сомасы:</label>
+          <input type="number" id="amount" required>
+
+          <button type="submit">Тапсырыс қосу</button>
+        </form>
+        <p id="orderMsg"></p>
+      </section>
+
+      <section id="clients" class="section">
+        <h2>Клиенттер тізімі</h2>
+        <ul id="clientList">
+          <li>Анна</li>
+          <li>Бекзат</li>
+          <li>Айдана</li>
+        </ul>
+      </section>
+
+      <section id="books" class="section">
+        <h2>Тауарлар тізімі</h2>
+        <ul id="bookList">
+          <li>Кітап A</li>
+          <li>Кітап B</li>
+          <li>Кітап C</li>
+        </ul>
+      </section>
+
+      <section id="payment" class="section">
+        <h2>Төлемдер</h2>
+        <form id="paymentForm">
+          <label>Төлем түрі:</label>
+          <select id="paymentType">
+            <option>Нақтылы</option>
+            <option>Карта арқылы</option>
+            <option>Онлайн</option>
+          </select>
+          <button type="submit">Төлем жасау</button>
+        </form>
+        <p id="paymentMsg"></p>
+      </section>
+
+      <section id="save" class="section">
+        <h2>Сақтау және басып шығару</h2>
+        <button onclick="alert('Тапсырыс сақталды!')">Сақтау</button>
+        <button onclick="window.print()">Басып шығару</button>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2025 Барлық құқықтар қорғалған</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('https://t3.ftcdn.net/jpg/06/26/38/26/360_F_626382685_IqmTKcsOaXSrgu2S2YEZy7TPiKIe7kdX.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+header {
+  background-color: rgba(0,0,0,0.7);
+  padding: 20px;
+  text-align: center;
+}
+
+header span {
+  display: block;
+  font-size: 0.9em;
+  color: #ccc;
+  margin-top: 5px;
+}
+
+.container {
+  display: flex;
+  min-height: 80vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: rgba(0,0,0,0.7);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar button {
+  background-color: #ffd700;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #ffcc00;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.section {
+  display: none;
+}
+
+.section h2 {
+  color: #ffd700;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #fff;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input, form select {
+  padding: 5px;
+  margin-top: 5px;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+}
+
+form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #ffd700;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #ffcc00;
+}
+
+footer {
+  background-color: rgba(0,0,0,0.7);
+  text-align: center;
+  padding: 15px;
+}
